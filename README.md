@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/IsaacGomes260653/ceub_projeto_seminario_web_2026-1/main/.github/banner-mobile.svg">
-    <img src="https://raw.githubusercontent.com/IsaacGomes260653/ceub_projeto_seminario_web_2026-1/main/.github/banner.svg" alt="Ciranda, trabalho em grupo do CEUB no ar na Vercel: brechó online com CRUD de usuários, perfis e funcionalidades, sacola com reserva, Pix simulado e arara 3D">
+    <img src="https://raw.githubusercontent.com/IsaacGomes260653/ceub_projeto_seminario_web_2026-1/main/.github/banner.svg" alt="Ciranda, trabalho em grupo de Desenvolvimento Web no UniCEUB, no ar na Vercel: brechó online com CRUD de usuários, perfis e funcionalidades, sacola com reserva, Pix simulado e arara 3D">
   </picture>
 </p>
 
