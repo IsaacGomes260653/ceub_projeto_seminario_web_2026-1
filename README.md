@@ -31,7 +31,7 @@
 
 ## Trabalho em grupo
 
-Projeto da disciplina de Desenvolvimento Web do CEUB, feito em grupo por:
+Projeto da disciplina de Desenvolvimento Web do UniCEUB, feito em grupo por:
 
 - **Lucas Amaral Evangelista** · [@lucasamarale](https://github.com/lucasamarale)
 - **Eduardo Clemente Cantuario** · [@Educlemente](https://github.com/Educlemente)
@@ -136,7 +136,7 @@ O professor pediu que o back-end siga estes itens e que o projeto tenha uma skil
 
 O banco tem dez tabelas no padrão `tbl_NNN_nome`, de `tbl_001_usuarios` a `tbl_010_sessoes`, definidas em `backend/prisma/schema.prisma` e criadas por migration. Quando a API sobe, ela aplica as migrations e grava os dados de demonstração. A documentação da API, gerada pelo Swagger, fica em https://ciranda-web.vercel.app/api/docs.
 
-As cores seguem a Central da Marca do CEUB; o logotipo da instituição não é usado. A arara e os modelos de camiseta, moletom e camisa vêm do componente Clothes Rack, de DiMaac UI. A página do componente não informa a licença, então o repositório traz só o pacote compilado (`frontend/public/arara3d/`), sem o código-fonte dele.
+As cores seguem a Central da Marca do UniCEUB; o logotipo da instituição não é usado. A arara e os modelos de camiseta, moletom e camisa vêm do componente Clothes Rack, de DiMaac UI. A página do componente não informa a licença, então o repositório traz só o pacote compilado (`frontend/public/arara3d/`), sem o código-fonte dele.
 
 ## Como rodar
 
@@ -222,7 +222,7 @@ A cada push ou pull request, o GitHub Actions (`.github/workflows/ci.yml`) confe
 
 ## English summary
 
-**Ciranda** is an online thrift store built as a group project for the Web Development course at CEUB (Brasília): people leave clothes on consignment, others reserve, pay with a simulated Pix and track the order. **[Open Ciranda](https://ciranda-web.vercel.app)** (Portuguese interface; demo accounts on the sign-in page, password `ciranda123`).
+**Ciranda** is an online thrift store built as a group project for the Web Development course at UniCEUB (Brasília): people leave clothes on consignment, others reserve, pay with a simulated Pix and track the order. **[Open Ciranda](https://ciranda-web.vercel.app)** (Portuguese interface; demo accounts on the sign-in page, password `ciranda123`).
 
 - **Team:** Lucas Amaral Evangelista ([@lucasamarale](https://github.com/lucasamarale)), Eduardo Clemente Cantuario ([@Educlemente](https://github.com/Educlemente)), Bruno Rodrigues dos Santos ([@Brunobrs86](https://github.com/Brunobrs86)) and Isaac Gomes de Moraes ([@IsaacGomes260653](https://github.com/IsaacGomes260653)). Original repository: [lucasamarale/ceub_projeto_seminario_web_2026-1](https://github.com/lucasamarale/ceub_projeto_seminario_web_2026-1); this copy is published with the group's permission, with the full commit history and original authorship.
 - **What it does:** CRUD for users, profiles and features, where each profile's features decide what the menu shows and what the API allows; plus a cart that holds items for 30 minutes, simulated Pix payment, order tracking, consignment with a 60% payout, a back-office panel and a 3D clothes rack.
